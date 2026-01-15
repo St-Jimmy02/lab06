@@ -1,1 +1,1 @@
-print("meow")
+print("wiwiwi a wiwiwi")
